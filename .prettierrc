@@ -1,4 +1,12 @@
 {
+  "singleQuote": false,
+  "tabWidth": 2,
+  "bracketSpacing": false,
+  "bracketSameLine": false,
+  "trailingComma": "all",
+  "arrowParens": "always",
+  "endOfLine": "auto",
+
   "plugins": [
     "prettier-plugin-tailwindcss"
   ]
